@@ -4,7 +4,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Noupada%20Sankar&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20Agents%20%7C%20Full%20Stack%20%7C%20Machine%20Learning&descAlignY=58" alt="Noupada Sankar header" width="100%" />
 
-### Hi there, I'm Sankar <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving Hand" width="35" />
+### Hi there, I'm Sankar 
 
 **Developer | AI Agent Builder | Full-Stack Developer | Final-Year B.Tech CSE**
 
