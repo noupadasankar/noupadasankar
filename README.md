@@ -6,7 +6,7 @@
 
 ### Hi there, I'm Sankar 👋
 
-**Solo Developer | AI Agent Builder | Full-Stack Developer | Final-Year B.Tech CSE**
+** Developer | AI Agent Builder | Full-Stack Developer | Final-Year B.Tech CSE**
 
 [![Open To Opportunities](https://img.shields.io/badge/✅%20Open%20To%20Opportunities-brightgreen?style=for-the-badge)](mailto:noupadashankar78@gmail.com)
 [![Portfolio](https://img.shields.io/badge/🌐%20Portfolio-Visit-blue?style=for-the-badge)](https://personal-website-2-gray.vercel.app/)
